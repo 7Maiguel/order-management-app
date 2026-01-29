@@ -387,6 +387,7 @@ DEPENDENCIES
   bundler-audit
   bunny
   debug
+  dotenv
   image_processing (~> 1.2)
   kamal
   kicks
