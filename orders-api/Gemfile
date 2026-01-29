@@ -54,4 +54,6 @@ group :development, :test do
   
   # Testing framework
   gem "rspec-rails"
+
+  gem 'dotenv'
 end

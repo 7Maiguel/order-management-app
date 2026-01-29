@@ -384,6 +384,7 @@ DEPENDENCIES
   bundler-audit
   bunny
   debug
+  dotenv
   faraday
   image_processing (~> 1.2)
   kamal
